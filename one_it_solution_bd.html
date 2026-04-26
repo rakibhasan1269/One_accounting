@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ONE ACCOUNTING | Hybrid ERP & Accounting Software | ONE IT SOLUTION</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f4f7fc;
+            color: #1a2a3f;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header hero area */
+        .hero {
+            background: linear-gradient(135deg, #0a2b44 0%, #10436b 100%);
+            border-radius: 0 0 32px 32px;
+            padding: 40px 0 60px;
+            margin-bottom: 40px;
+            color: white;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.15);
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero-text {
+            flex: 2;
+        }
+
+        .hero-badge {
+            background: #facc15;
+            color: #0a2b44;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.25rem 1rem;
+            border-radius: 40px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            background: linear-gradient(120deg, #fff, #cde9ff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1.8rem;
+            max-width: 550px;
+        }
+
+        .hero-contact {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(6px);
+            padding: 1rem 1.5rem;
+            border-radius: 48px;
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .hero-contact i {
+            margin-right: 8px;
+            color: #facc15;
+        }
+
+        .stats-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+            background: white;
+            border-radius: 28px;
+            padding: 20px 30px;
+            margin: 40px 0;
+            box-shadow: 0 12px 24px -12px rgba(0,0,0,0.05);
+        }
+
+        .stat-item {
+            flex: 1;
+            text-align: center;
+            min-width: 160px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: #facc15;
+            border-radius: 4px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.75rem;
+            box-shadow: 0 18px 30px -12px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 25px 35px -14px rgba(0,0,0,0.1);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 28px;
+            margin: 40px 0;
+        }
+
+        .icon-circle {
+            background: #eef2ff;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 18px;
+            font-size: 28px;
+            color: #1e4a76;
+            margin-bottom: 1rem;
+        }
+
+        .badge-offline {
+            background: #e0f2e9;
+            color: #1f6e43;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 40px;
+            display: inline-block;
+            margin-top: 12px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 28px;
+            margin: 40px 0;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 32px;
+            padding: 1.8rem 1.5rem;
+            text-align: center;
+            transition: 0.2s;
+            border: 1px solid #e9eef3;
+        }
+
+        .pricing-card.featured {
+            border-top: 5px solid #facc15;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08);
+        }
+
+        .price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #0f2c46;
+            margin: 0.5rem 0;
+        }
+
+        .btn-gold {
+            background: #facc15;
+            color: #0f2c46;
+            padding: 0.6rem 1.6rem;
+            font-weight: 700;
+            border-radius: 40px;
+            display: inline-block;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: 0.2s;
+        }
+
+        .btn-outline-gold {
+            background: transparent;
+            border: 1.5px solid #facc15;
+            color: #0f2c46;
+            padding: 0.6rem 1.6rem;
+            font-weight: 600;
+            border-radius: 40px;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .contact-cta {
+            background: linear-gradient(115deg, #0a2b44, #0f3b5c);
+            border-radius: 36px;
+            padding: 2.5rem 2rem;
+            margin: 48px 0;
+            color: white;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            border-top: 1px solid #dce5ef;
+            margin-top: 2rem;
+            color: #4a627a;
+        }
+
+        @media (max-width: 780px) {
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
+            .stats-row {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-contact {
+                flex-direction: column;
+                background: rgba(0,0,0,0.3);
+                border-radius: 28px;
+            }
+
+            .container {
+                padding: 0 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <span class="hero-badge"><i class="fas fa-rocket"></i> Next‑Gen Hybrid ERP</span>
+                <h1>ONE ACCOUNTING</h1>
+                <p>Complete Accounting & ERP – Works anywhere. Offline-first, cloud‑ready. Built for Bangladeshi businesses.</p>
+                <div class="hero-contact">
+                    <span><i class="fas fa-building"></i> ONE IT SOLUTION</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Shafipur, Kaliakoir, Gazipur, Dhaka</span>
+                    <span><i class="fas fa-phone-alt"></i> 01303757415</span>
+                    <span><i class="fas fa-envelope"></i> eng.rakib1992@gmail.com</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <!-- Hybrid trust badges -->
+    <div class="stats-row">
+        <div class="stat-item"><i class="fas fa-database" style="color:#facc15; font-size: 26px;"></i> <strong>100% Offline Ready</strong><br> Full data entry without internet</div>
+        <div class="stat-item"><i class="fas fa-cloud-upload-alt" style="color:#facc15; font-size: 26px;"></i> <strong>Auto Cloud Sync</strong><br> Real‑time backup & team collaboration</div>
+        <div class="stat-item"><i class="fas fa-shield-alt" style="color:#facc15; font-size: 26px;"></i> <strong>AES‑256 + Audit Trail</strong><br> Bank‑grade security & compliance</div>
+    </div>
+
+    <!-- Features section -->
+    <div style="text-align: center; margin: 30px 0 10px;"><span class="section-title">Powerful Core Modules</span><p style="margin-top: 20px;">Works seamlessly offline & online – designed for real business continuity</p></div>
+    <div class="feature-grid">
+        <div class="card"><div class="icon-circle"><i class="fas fa-book"></i></div><h3>General Ledger</h3><p>Chart of accounts, journal entries, trial balance, P&L, balance sheet, cash flow.</p><span class="badge-offline"><i class="fas fa-check-circle"></i> Full offline</span></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-truck"></i></div><h3>Accounts Payable</h3><p>Vendor management, purchase orders, bill entry, aging reports, expense tracking.</p><span class="badge-offline"><i class="fas fa-sync-alt"></i> Offline + vendor portal online</span></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-receipt"></i></div><h3>Accounts Receivable</h3><p>Invoicing, credit notes, payment reminders, late fees, customer statements.</p><span class="badge-offline"><i class="fas fa-link"></i> Online payment links + auto reconciliation</span></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-university"></i></div><h3>Bank Reconciliation</h3><p>Statement import, AI matching, reconciliation reports (manual offline, auto online).</p></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-cubes"></i></div><h3>Inventory Management</h3><p>Stock tracking, barcode, reorder alerts, multi-warehouse, COGS, assembly.</p><span class="badge-offline"><i class="fas fa-mobile-alt"></i> Offline stock sync</span></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-users"></i></div><h3>Payroll & HR</h3><p>Salary processing, leave, attendance, payslip, PF, statutory deductions.</p></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-chart-pie"></i></div><h3>AI Reporting & Analytics</h3><p>50+ reports, custom builder, forecasting, anomaly detection, real‑time dashboards.</p><span class="badge-offline">AI insights + sync</span></div>
+        <div class="card"><div class="icon-circle"><i class="fas fa-lock"></i></div><h3>Security & Audit</h3><p>Role based access, 2FA, complete audit trail, daily backup (local+cloud).</p></div>
+    </div>
+
+    <!-- Compliance & VAT section -->
+    <div style="display: flex; flex-wrap: wrap; gap: 30px; background: #eef3fa; border-radius: 32px; padding: 30px; margin: 48px 0;">
+        <div style="flex:1"><i class="fas fa-file-invoice" style="font-size: 2rem; color:#facc15;"></i><h3 style="margin-top: 12px;">Bangladesh VAT Ready</h3><p>E-invoicing, VAT/GST calculation, NBR compliant tax returns & audit trail.</p></div>
+        <div style="flex:1"><i class="fas fa-microchip" style="font-size: 2rem; color:#facc15;"></i><h3 style="margin-top: 12px;">AI Automation</h3><p>Smart invoice scanning, predictive cash flow, auto bank reconciliation (90%+ match).</p></div>
+        <div style="flex:1"><i class="fas fa-chart-line" style="font-size: 2rem; color:#facc15;"></i><h3 style="margin-top: 12px;">Multi‑Currency & Consolidation</h3><p>Foreign transactions, real exchange rates, branch consolidation.</p></div>
+    </div>
+
+    <!-- Pricing section (exactly corrected) -->
+    <div style="text-align: center;"><span class="section-title">Transparent Licensing</span><p style="margin-top: 20px;">One‑time license — no hidden fees. Optional annual maintenance (15% of license fee).</p></div>
+    <div class="pricing-grid">
+        <div class="pricing-card"><h3>Solo</h3><div class="price">12,000 BDT</div><p>One-time</p><hr style="margin: 15px 0;"><ul style="list-style: none; padding: 0;"><li>✔️ 1 user, full offline</li><li>❌ No online sync</li><li>📊 GL, AP, AR, Inventory</li><li>📈 Basic reports</li></ul><a href="#" class="btn-outline-gold">Inquire</a></div>
+        <div class="pricing-card featured"><h3>Professional</h3><div class="price">25,000 BDT</div><p>One-time</p><hr style="margin: 15px 0;"><ul style="list-style: none; padding: 0;"><li>👥 3 users, offline + limited sync</li><li>☁️ Cloud backup</li><li>🧾 Payroll, advanced inventory</li><li>📊 Dashboard & analytics</li></ul><a href="#" class="btn-gold">Get quote</a></div>
+        <div class="pricing-card"><h3>Enterprise</h3><div class="price">55,000 BDT</div><p>One-time</p><hr style="margin: 15px 0;"><ul style="list-style: none; padding: 0;"><li>🏢 10+ users, unlimited online sync</li><li>🤖 AI analytics, multi‑branch</li><li>🛡️ Priority support + 1 year updates</li><li>🔐 Full audit trail</li></ul><a href="#" class="btn-outline-gold">Contact sales</a></div>
+        <div class="pricing-card"><h3>Cloud Business</h3><div class="price">2,500 / month</div><p>Subscription</p><hr style="margin: 15px 0;"><ul style="list-style: none; padding: 0;"><li>🌐 5+ users, real‑time online only</li><li>📱 Mobile app, bank feeds</li><li>🔄 Always latest version</li><li>💾 Server backups included</li></ul><a href="#" class="btn-outline-gold">Try now</a></div>
+    </div>
+    <p style="text-align: center; font-size: 0.85rem; margin-top: -20px;">*Annual maintenance optional (15% of license) includes updates, priority support and cloud storage.</p>
+
+    <!-- system & why choose -->
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; margin: 50px 0;">
+        <div style="flex:1; background: #fff; border-radius: 28px; padding: 1.8rem;">
+            <i class="fas fa-laptop-code" style="font-size: 1.8rem; color:#facc15;"></i>
+            <h3 style="margin: 12px 0;">System Requirements</h3>
+            <ul style="margin-left: 1rem;">
+                <li>Windows 10/11 / Linux / Android 11+</li>
+                <li>Intel Core i3 (i5 recommended)</li>
+                <li>4GB RAM (8GB for larger data)</li>
+                <li>1GB free disk (offline DB)</li>
+                <li>Internet only for sync & cloud features</li>
+            </ul>
+        </div>
+        <div style="flex:2; background: #fff; border-radius: 28px; padding: 1.8rem;">
+            <i class="fas fa-star-of-life" style="font-size: 1.8rem; color:#facc15;"></i>
+            <h3 style="margin: 12px 0;">Why ONE ACCOUNTING?</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0;">
+                <span class="badge-offline" style="background:#fef3c7;">✅ Made for Bangladesh</span>
+                <span class="badge-offline" style="background:#fef3c7;">✅ 100% Local Support</span>
+                <span class="badge-offline" style="background:#fef3c7;">✅ Data Privacy</span>
+                <span class="badge-offline" style="background:#fef3c7;">✅ No subscription traps</span>
+                <span class="badge-offline" style="background:#fef3c7;">✅ Hybrid flexibility</span>
+            </div>
+            <p>Trusted by audit firms, manufacturing, retail and NGOs across Gazipur, Dhaka and nationwide.</p>
+        </div>
+    </div>
+
+    <!-- CTA contact -->
+    <div class="contact-cta">
+        <h2 style="font-size: 1.8rem;">Ready to modernize your business accounting?</h2>
+        <p style="max-width: 650px; margin: 16px auto;">ONE ACCOUNTING works both offline and online — field staff log transactions without internet, head office gets real‑time insights.</p>
+        <div style="background: rgba(255,255,245,0.1); border-radius: 48px; padding: 1.5rem; max-width: 550px; margin: 24px auto;">
+            <i class="fas fa-map-marker-alt"></i> Shafipur, Kaliakoir, Gazipur, Dhaka, Bangladesh<br>
+            <i class="fas fa-phone-alt"></i> <strong>01303757415</strong> (Call / WhatsApp)<br>
+            <i class="fas fa-envelope"></i> eng.rakib1992@gmail.com<br>
+            <div style="margin-top: 1rem;">
+                <a href="#" class="btn-gold" style="display: inline-block; margin-right: 12px;"><i class="fas fa-calendar-check"></i> Schedule free demo</a>
+                <a href="#" class="btn-outline-gold" style="background: transparent; color:white; border-color: white;"><i class="fas fa-download"></i> Download brochure</a>
+            </div>
+        </div>
+        <p><i class="fas fa-lock"></i> 15‑day free enterprise trial · No commitment</p>
+    </div>
+</div>
+<footer>
+    <p>© 2025 ONE IT SOLUTION — All rights reserved. | ONE ACCOUNTING® Hybrid ERP for modern businesses</p>
+    <p style="margin-top: 6px; font-size: 0.75rem;">This document is a proprietary offering. Unauthorised reproduction prohibited.</p>
+</footer>
+</body>
+</html>
